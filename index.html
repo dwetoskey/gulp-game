@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gulp! A very round cat game</title>
+<meta name="description" content="Gulp! is a free browser game about a round, toothless cat who swallows critters for their powers. 20 levels, 10 bosses, 45 combos and a level maker.">
+<meta property="og:title" content="Gulp!"><meta property="og:description" content="No teeth. No brakes. No thoughts."><meta property="og:image" content="gulp.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Chango;src:url(fonts/chango.woff2)}@font-face{font-family:Nunito;src:url(fonts/nunito.woff2);font-weight:200 1000}
+*{box-sizing:border-box}body{margin:0;background:#c81e62;color:#fff;font:700 18px/1.5 Nunito,system-ui,sans-serif}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:78vh}
+.say{padding:clamp(24px,6vw,80px);align-self:center}.pic{background:url(gulp.jpg) center/cover;min-height:300px;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+h1{font:400 clamp(64px,11vw,140px)/.95 Chango,system-ui;margin:0 0 12px;color:#ffe14a;text-shadow:0 6px 0 #4b2170}p{margin:0 0 22px;max-width:34em}
+.go{display:inline-block;background:#ffe14a;color:#3a1258;font-weight:900;font-size:24px;padding:14px 38px;border-radius:18px;text-decoration:none;box-shadow:0 6px 0 #4b2170}.go:focus-visible{outline:4px solid #fff;outline-offset:3px}
+.how{background:#3a1258;padding:clamp(24px,5vw,60px) clamp(24px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px}
+h2{font:400 26px/1.1 Chango,system-ui;color:#ffe14a;margin:0 0 10px}ul{margin:0;padding-left:20px}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.pic{clip-path:none;order:-1;min-height:46vw}}
+</style></head><body>
+<div class="top"><div class="say"><h1>Gulp!</h1><p>No teeth. No brakes. No thoughts. A very round cat swallows critters whole and borrows their powers.</p><a class="go" href="play/">Play</a></div><div class="pic" role="img" aria-label="Gulp, a round tabby cat with starry eyes, in a mushroom swamp"></div></div>
+<div class="how">
+<div><h2>On a computer</h2><ul><li>Arrows run, Down loafs</li><li>Space jumps, X eats</li><li>C uses a power, Z starts zoomies</li><li>F11 is full screen</li></ul></div>
+<div><h2>On a phone</h2><ul><li>Turn it sideways</li><li>Left thumb: drag to run, drag down to loaf</li><li>Right thumb: jump, eat, power</li></ul></div>
+<div><h2>Good to know</h2><ul><li>20 levels, 10 bosses, 45 combos</li><li>Make your own levels and send friends a code</li><li>Progress is saved in this browser</li><li>The first load takes a moment</li></ul></div>
+</div></body></html>
